@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detalles</title>
+</head>
+<body>
+    <h1>Detalles</h1>
+    <p><label>Nombre: </label><label id="nombre"></label></p>
+    <p><label>Apellido: </label><label id="apellido"></label></p>
+    <p><label>Telefono: </label><label id="telefono"></label></p>
+    <script>
+        const params = new URLSearchParams(window.location.search);
+        document.getElementById("nombre").textContent = params.get("nombre") || "";
+        document.getElementById("apellido").textContent = params.get("apellido") || "";
+        document.getElementById("telefono").textContent = params.get("telefono") || "";
+    </script>
+</body>
+</html>
