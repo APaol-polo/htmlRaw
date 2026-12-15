@@ -7,11 +7,15 @@
 </head>
 <body>
     <h1>Hola mama, yo edwin hice el cambio que ahora ves.</h1>
-    <h2>Tarea dos:</h2>
+    <h2>Tarea tres:</h2>
     <p>
-        Vas a crear una tabla en html debajo de este parrafo. 
-        Crealo de 3 columnas y 4 filas. En la primera fila colocas. Nombre|Apellido|telefono.
-        En las demas filas vas a colocar informacion inventada de 3 personas. O sea, tres nombres, tres apellidos y 3 telefonos.
+        El botón de Angie ya abre detalles.html y le pasa su nombre, apellido y teléfono.
+        Ahora cambia los enlaces de Sara y de Javier para que cada fila pase sus propios datos, igual que el de Angie.
+    </p>
+    <p>
+        También hay un error: la tabla está fuera de body. Body se cierra y después empieza la tabla.
+        En HTML, lo que se ve en la página debe ir dentro de body. Si queda fuera, el documento está mal armado y el navegador tiene que adivinar dónde ponerlo.
+        Mueve toda la tabla para que quede dentro de body, antes de cerrarlo.
     </p>
 </body>
 <table>
@@ -32,7 +36,7 @@
 <td>312216037</td>
 
 <td> 
- <a href="detalles.html">
+ <a href="detalles.html?nombre=Angie&apellido=Polo&telefono=312216037">
  <button type="button">Ver detalle</button>
  </a>
  </td>
